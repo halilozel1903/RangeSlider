@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/halilozel1903/RangeSlider/actions/workflows/ci.yml"><img src="https://github.com/halilozel1903/RangeSlider/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-  <img src="https://img.shields.io/badge/Swift-6.2-F05138?logo=swift&logoColor=white" alt="Swift 6.2">
+  <img src="https://img.shields.io/badge/Swift-6.2%2B-F05138?logo=swift&logoColor=white" alt="Swift 6.2 or newer">
   <img src="https://img.shields.io/badge/iOS-17%2B-000000?logo=apple" alt="iOS 17+">
   <img src="https://img.shields.io/badge/macOS-14%2B-000000?logo=apple" alt="macOS 14+">
   <img src="https://img.shields.io/badge/watchOS-10%2B-000000?logo=apple" alt="watchOS 10+">
@@ -82,7 +82,7 @@ Or add it to `Package.swift`:
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/halilozel1903/RangeSlider", from: "1.0.0")
+    .package(url: "https://github.com/halilozel1903/RangeSlider", from: "1.1.0")
 ],
 targets: [
     .target(name: "MyApp", dependencies: [
@@ -203,7 +203,7 @@ Run `RangesPhone` on an iPhone simulator, `RangesMac` on the Mac and `RangesWatc
 
 ## Requirements
 
-- Xcode 26 or later (Swift 6.2 toolchain)
+- Xcode 26 or later (Swift 6.2 or newer); built and tested with Xcode 27 and Swift 6.4
 - iOS 17+, macOS 14+, watchOS 10+
 
 ## Contributing
